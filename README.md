@@ -1,1 +1,9 @@
-# sapfc
+# SAPFC Women short links
+
+Forwarding pages for the SAPFC Women away link.
+
+- `/sapfc/away` opens the away page (players say when they cannot make training or a game).
+- `/sapfc/away?d=yyyy-mm-dd` opens it straight to one session.
+- `card.png` is the WhatsApp preview image.
+
+The real page is the Apps Script web app; these files only forward to it.
